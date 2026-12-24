@@ -19,7 +19,7 @@ Run these two at the same time, each as its own sub-agent:
 - **Version numbers and dates in prose, comments, docs and test names**: "as of v2.3", "added in 1.4", "since Nov 2026", "updated 2026-11-12", "(new in this release)". Leave alone: real versions in manifests, lockfiles, dependency pins, migrations, changelogs and test fixtures, and dates the code actually uses.
 - **Statements that say work is unfinished or unchecked**: TODO, FIXME, XXX, HACK, TBD, WIP, "to be done", "not yet implemented", "will be added later", "for now", "temporary", "placeholder", "needs to be verified", "to check", "pending", "should probably", and the same idea in other words. Check strings, docs and test names as well as comments.
 
-**b. Unslop.** The sub-agent reads `~/.claude/skills/unslop/SKILL.md` and runs its audit-only mode on every comment, doc paragraph and other prose in the change.
+**b. Unslop.** The sub-agent uses the [unslop](https://raw.githubusercontent.com/uipath-shubham/workplace-skills/main/unslop/SKILL.md) skill: give it that URL and tell it to download the file in full (e.g. `curl -fsSL <url>`), not work from a summary, read all of it and follow it. It runs its audit-only mode on every comment, doc paragraph and other prose in the change.
 
 Neither sub-agent edits files. Each returns its hits as file:line, the quoted text and the reason.
 
@@ -29,7 +29,7 @@ Fix every hit from both scans:
 - The work is done, or the statement is stale: delete it, or rewrite it to say what is true now.
 - A version or date that carries a real why: keep the why and drop the number ("needed because the v2 API drops X" becomes "needed because the API drops X").
 - The work really is outstanding: remove it from the change and record it for **Follow-up work** in the PR body. Never delete one silently, and never do the outstanding work as part of this skill.
-- An unslop hit: rewrite the text the way the unslop skill says to.
+- An unslop hit: rewrite the text the way the [unslop](https://raw.githubusercontent.com/uipath-shubham/workplace-skills/main/unslop/SKILL.md) skill says to (download and read it in full yourself first, as in step 2b).
 
 ## 4. Re-run
 

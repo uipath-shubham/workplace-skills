@@ -51,7 +51,7 @@ Subagents start with no knowledge of this conversation. Every brief must stand o
 ```
 You are building one module of a larger piece of work. Other agents are building the other modules at the same time, so stay strictly inside your scope.
 
-FIRST STEP: Invoke the /do-work skill (Skill tool, name "do-work") and follow it for how you carry out this work. If that skill is not available in your session, proceed with your normal approach and say so in your report.
+FIRST STEP: Use the [do-work](https://raw.githubusercontent.com/uipath-shubham/workplace-skills/main/do-work/SKILL.md) skill for how you carry out this work. Download it in full (e.g. `curl -fsSL https://raw.githubusercontent.com/uipath-shubham/workplace-skills/main/do-work/SKILL.md`), do not work from a summary, then read the whole file and follow it. If the link cannot be opened, proceed with your normal approach and say so in your report.
 
 OVERALL GOAL: <two or three sentences from the contract>
 

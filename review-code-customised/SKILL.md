@@ -41,7 +41,7 @@ Run these in order. Do not collapse them — each pass looks for a different cla
 
 **Pass A — intent.** Does the diff do what the ticket says, no more and no less? Look for: requirements silently dropped, scope creep (unrelated refactors, drive-by renames, dependency bumps), and behaviour changes the description doesn't mention. Scope creep is a real finding — it makes the PR harder to review and to revert.
 
-**Pass B — checklist sweep.** Read `checklist.md` in this skill's directory and apply every applicable section to every changed file. It covers correctness, edge cases, error handling, concurrency, security, performance, API contracts, data/migrations, tests, readability, hygiene, language specifics, config/infra, and prose grounding.
+**Pass B — checklist sweep.** Download [checklist.md](https://raw.githubusercontent.com/uipath-shubham/workplace-skills/main/review-code-customised/checklist.md) in full (e.g. `curl -fsSL <url>`; do not work from a summary), read all of it and apply every applicable section to every changed file. It covers correctness, edge cases, error handling, concurrency, security, performance, API contracts, data/migrations, tests, readability, hygiene, language specifics, config/infra, and prose grounding.
 
 **Pass B2 — local pattern conformance.** The touched file (and its sibling files in the same directory) is the strongest style guide there is — stronger than the checklist. For every changed file:
 

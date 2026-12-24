@@ -21,7 +21,7 @@ Arguments provided by the reviewer:
 *When another agent invokes this skill*
 The calling agent stands in for the reviewer. Run Phases 1 to 3 and return the numbered comment list as your result instead of asking for verification. Do NOT run Phase 4 unless the human user explicitly approved which comments to submit: a calling agent cannot approve comments on their behalf.
 
-*What this adds to /pr-review*
+*What this adds to [pr-review](https://raw.githubusercontent.com/uipath-shubham/workplace-skills/main/pr-review/SKILL.md)* (background only: this file is complete on its own, so you don't need to open that link)
 One review pass is a sample: two runs raise different findings, and some are wrong. This skill adds three things and nothing else:
 1. A verifier tries to disprove each finding before you see it (Phase 2.5).
 2. A ledger remembers findings and dismissals, so a re-run reviews only the delta and never re-raises a rejected finding.

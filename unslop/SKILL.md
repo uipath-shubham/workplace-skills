@@ -11,6 +11,25 @@ metadata:
 
 # Unslop
 
+**If you opened this file by URL:** its support files (`references/`, `presets/`,
+`scripts/`) sit beside it in the `unslop/` folder of the repo. Resolve every relative
+path against `https://raw.githubusercontent.com/uipath-shubham/workplace-skills/main/unslop/`
+and download files in full (e.g. `curl -fsSL <url>`), not as a summary. The preset
+files are `presets/crisp-human.md`, `presets/warm-human.md`, `presets/expert-human.md`
+and `presets/story-lean.md`.
+
+The Python scripts depend on each other, so when you need them, clone the repo into a
+temporary folder and run them from the folder this prints:
+
+```bash
+dir="$(mktemp -d)" && git clone --depth 1 https://github.com/uipath-shubham/workplace-skills "$dir" && cd "$dir/unslop" && pwd
+```
+
+Pass the user's files as absolute-path arguments (`python3 scripts/banned_phrase_scan.py
+/abs/file.md`); `<<<` takes the text itself, not a path. Write anything the user will want
+later, such as `.unslop/voice/` profiles, to an absolute path in their own folder, not the
+clone, and keep `.unslop/` out of their git commits.
+
 Humanize AI-generated prose. Audit first. Rewrite only when the user asks for a rewrite.
 
 For every audit or rewrite, read [references/core-contract.md](references/core-contract.md).
