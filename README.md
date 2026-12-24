@@ -1,6 +1,6 @@
 # Workplace skills
 
-This repository holds 10 skills for AI agents. A skill is a set of written instructions for one kind of work, such as reviewing a pull request or cleaning up a draft. You use them by link, with nothing to install: give an agent your task and the raw link of one skill, and it reads the instructions and follows links to anything else it needs.
+This repository holds 11 skills for AI agents. A skill is a set of written instructions for one kind of work, such as reviewing a pull request or cleaning up a draft. You use them by link, with nothing to install: give an agent your task and the raw link of one skill, and it reads the instructions and follows links to anything else it needs.
 
 ## How to use a skill
 
@@ -20,6 +20,7 @@ Some skills need access to other tools. The pull request skills, for example, us
 
 | Skill-Name | What it does |
 |---|---|
+| [improve-jira-bug-ticket](https://raw.githubusercontent.com/uipath-shubham/workplace-skills/main/improve-jira-bug-ticket/SKILL.md) | Give it a rough bug summary or an existing Jira ticket. It turns it into a clear, structured ticket that anyone can pick up, and shows you the draft before touching Jira. |
 | [do-work](https://raw.githubusercontent.com/uipath-shubham/workplace-skills/main/do-work/SKILL.md) | Does the work from the context you give it, then has a review agent surface issues and fixes the relevant ones. Everything stays uncommitted in your local working tree for you to look over. |
 | [orchestrate-modular-work](https://raw.githubusercontent.com/uipath-shubham/workplace-skills/main/orchestrate-modular-work/SKILL.md) | Give it big tasks once you have a plan ready. It acts like a project lead: splits a big job among several agents, then makes sure the pieces fit together. |
 | [critique-skill](https://raw.githubusercontent.com/uipath-shubham/workplace-skills/main/critique-skill/SKILL.md) | Picks a plan apart before you build it, looking for gaps, wrong assumptions and unnecessary work. |
