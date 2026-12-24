@@ -43,5 +43,6 @@ These changes break links:
 
 ## Credits
 
+- Some skills are adapted from or built on [skill-streak](https://github.com/RobinMennens-UiPath/skill-streak) by Robin Mennens ([@RobinMennens-UiPath](https://github.com/RobinMennens-UiPath)), MIT License.
 - unslop comes from https://github.com/theclaymethod/unslop (MIT License, author claytonkim).
 - socratic-tutor comes from https://github.com/janestreet/agent_skills (MIT License, Copyright (c) 2026 Jane Street Group, LLC).
